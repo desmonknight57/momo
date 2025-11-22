@@ -1,0 +1,41 @@
+{
+  "name": "mtn-momo-website",
+  "version": "1.0.0",
+  "description": "A complete MTN Mobile Money website clone with multi-language support (English & French)",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=index.html --watch=./",
+    "dev": "live-server --port=3000 --open=index.html --watch=./",
+    "build": "echo 'No build process needed for static site'",
+    "serve": "live-server --port=3000",
+    "deploy": "echo 'Add deployment commands here'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "mtn",
+    "momo",
+    "mobile-money",
+    "fintech",
+    "website",
+    "multi-language",
+    "responsive",
+    "static-site"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mtn-momo-website.git"
+  },
+  "homepage": "https://yourusername.github.io/mtn-momo-website",
+  "browserslist": [
+    "defaults",
+    "not IE 11"
+  ]
+}

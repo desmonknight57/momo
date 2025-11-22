@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTN MoMo - Business</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button id="lang-en" class="lang-btn active">English</button>
+        <button id="lang-fr" class="lang-btn">Français</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/logo.png" alt="MTN MoMo" class="logo responsive-img">
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link" data-en="Home" data-fr="Accueil">Home</a></li>
+                <li class="nav-item"><a href="consumer.html" class="nav-link" data-en="Consumer" data-fr="Consommateur">Consumer</a></li>
+                <li class="nav-item"><a href="business.html" class="nav-link active" data-en="Business" data-fr="Entreprise">Business</a></li>
+                <li class="nav-item"><a href="agents.html" class="nav-link" data-en="Agents" data-fr="Agents">Agents</a></li>
+                <li class="nav-item"><a href="leadership.html" class="nav-link" data-en="Leadership" data-fr="Leadership">Leadership</a></li>
+                <li class="nav-item"><a href="apis-partners.html" class="nav-link" data-en="APIs & Partners" data-fr="APIs & Partenaires">APIs & Partners</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/business-bg.jpg') center/cover;">
+        <div class="container">
+            <h1 data-en="Business Solutions" data-fr="Solutions d'Entreprise">Business Solutions</h1>
+            <p data-en="Grow your business with our mobile money solutions" 
+               data-fr="Développez votre entreprise avec nos solutions de mobile money">
+                Grow your business with our mobile money solutions
+            </p>
+        </div>
+    </section>
+
+    <!-- Business Services -->
+    <section class="content-section">
+        <div class="container">
+            <h2 data-en="Business Services" data-fr="Services aux Entreprises">Business Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3 data-en="Payment Collections" data-fr="Collecte de Paiements">Payment Collections</h3>
+                    <p data-en="Accept payments from customers easily" 
+                       data-fr="Acceptez facilement les paiements des clients">
+                        Accept payments from customers easily
+                    </p>
+                </div>
+                <div class="service-card">
+                    <h3 data-en="Bulk Payments" data-fr="Paiements en Masse">Bulk Payments</h3>
+                    <p data-en="Make multiple payments to employees and suppliers" 
+                       data-fr="Effectuez des paiements multiples aux employés et fournisseurs">
+                        Make multiple payments to employees and suppliers
+                    </p>
+                </div>
+                <div class="service-card">
+                    <h3 data-en="API Integration" data-fr="Intégration API">API Integration</h3>
+                    <p data-en="Integrate mobile money into your systems" 
+                       data-fr="Intégrez le mobile money dans vos systèmes">
+                        Integrate mobile money into your systems
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/language-switcher.js"></script>
+</body>
+</html>
